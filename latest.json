@@ -15,7 +15,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-21T09:20:35.183645",
+    "last_updated": "2026-12-21T19:16:25.937112",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.74"
@@ -26,21 +26,21 @@
     "priority": 3,
     "signals": {
       "hrv": {
-        "status": "unavailable",
-        "value": null,
-        "baseline_7d": 45.0,
-        "delta_pct": null
+        "status": "green",
+        "value": 46.0,
+        "baseline_7d": 45.1,
+        "delta_pct": 2.0
       },
       "rhr": {
-        "status": "amber",
-        "value": 59,
-        "baseline_7d": 55.9,
-        "delta_bpm": 3.1
+        "status": "green",
+        "value": 54,
+        "baseline_7d": 55.1,
+        "delta_bpm": -1.1
       },
       "sleep": {
-        "status": "unavailable",
-        "hours": null,
-        "quality": null
+        "status": "amber",
+        "hours": 6.9,
+        "quality": 2
       },
       "acwr": {
         "status": "green",
@@ -51,8 +51,8 @@
         "value": null
       },
       "ri": {
-        "status": "unavailable",
-        "value": null
+        "status": "green",
+        "value": 1.04
       },
       "tsb": {
         "status": "green",
@@ -60,10 +60,10 @@
       }
     },
     "signal_summary": {
-      "green": 2,
+      "green": 5,
       "amber": 1,
       "red": 0,
-      "unavailable": 4
+      "unavailable": 1
     },
     "phase_context": {
       "phase": "Build",
@@ -73,7 +73,7 @@
     },
     "race_week_defers": false,
     "modification": null,
-    "reason": "P3 green light. 2 green, 1 amber (threshold 3), 0 red. Note: 4 signals unavailable \u2014 limited data.",
+    "reason": "P3 green light. 5 green, 1 amber (threshold 3), 0 red.",
     "alarm_refs": []
   },
   "history": {
@@ -166,21 +166,21 @@
     },
     "current_metrics": {
       "weight_kg": 86.699,
-      "resting_hr": 59,
-      "hrv": null,
-      "sleep_quality": null,
-      "sleep_hours": null,
-      "sleep_formatted": null
+      "resting_hr": 54,
+      "hrv": 46.0,
+      "sleep_quality": 2,
+      "sleep_hours": 6.9,
+      "sleep_formatted": "6h54m"
     }
   },
   "derived_metrics": {
-    "recovery_index": null,
-    "hrv_baseline_7d": 45.0,
-    "rhr_baseline_7d": 55.9,
+    "recovery_index": 1.04,
+    "hrv_baseline_7d": 45.1,
+    "rhr_baseline_7d": 55.1,
     "hrv_baseline_28d": 46.1,
-    "rhr_baseline_28d": 54.3,
-    "latest_hrv": null,
-    "latest_rhr": 59,
+    "rhr_baseline_28d": 54.1,
+    "latest_hrv": 46.0,
+    "latest_rhr": 54,
     "acwr": 0.82,
     "acwr_interpretation": "optimal",
     "monotony": 0.97,
@@ -192,7 +192,7 @@
     "multi_sport_detected": true,
     "strain": 343.0,
     "stress_tolerance": 3.5,
-    "load_recovery_ratio": null,
+    "load_recovery_ratio": 3.4,
     "tss_7d_total": 354.0,
     "tss_28d_total": 1730.0,
     "zone_distribution_7d": {
@@ -352,9 +352,9 @@
     "p_max": 1109,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-21T09:20:35.183207",
+    "calculation_timestamp": "2026-12-21T19:16:25.936497",
     "data_quality": {
-      "hrv_data_points": 6,
+      "hrv_data_points": 7,
       "rhr_data_points": 7,
       "activities_7d": 9,
       "activities_28d": 27,
@@ -863,13 +863,13 @@
     {
       "date": "2026-12-21",
       "weight_kg": null,
-      "resting_hr": 59,
-      "hrv_rmssd": null,
+      "resting_hr": 54,
+      "hrv_rmssd": 46.0,
       "hrv_sdnn": null,
-      "sleep_hours": null,
-      "sleep_formatted": null,
-      "sleep_quality": null,
-      "sleep_score": null,
+      "sleep_hours": 6.9,
+      "sleep_formatted": "6h54m",
+      "sleep_quality": 2,
+      "sleep_score": 81.0,
       "mental_energy": null,
       "fatigue": null,
       "soreness": null,
@@ -891,8 +891,8 @@
     "total_training_formatted": "5h40m",
     "total_tss": 354,
     "activities_count": 9,
-    "avg_hrv": 45.0,
-    "avg_resting_hr": 55.9
+    "avg_hrv": 45.1,
+    "avg_resting_hr": 55.1
   },
   "race_calendar": {
     "next_race": null,
