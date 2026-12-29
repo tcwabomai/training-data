@@ -15,7 +15,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-29T01:05:55.063392",
+    "last_updated": "2026-12-29T08:15:49.718715",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.74"
@@ -51,10 +51,10 @@
         "delta_pct": null
       },
       "rhr": {
-        "status": "unavailable",
-        "value": null,
-        "baseline_7d": 56,
-        "delta_bpm": null
+        "status": "green",
+        "value": 54,
+        "baseline_7d": 56.1,
+        "delta_bpm": -2.1
       },
       "sleep": {
         "status": "unavailable",
@@ -75,10 +75,10 @@
       }
     },
     "signal_summary": {
-      "green": 0,
+      "green": 1,
       "amber": 1,
       "red": 0,
-      "unavailable": 5
+      "unavailable": 4
     },
     "phase_context": {
       "phase": "Build",
@@ -184,7 +184,7 @@
     },
     "current_metrics": {
       "weight_kg": 86.699,
-      "resting_hr": 57,
+      "resting_hr": 54,
       "hrv": null,
       "sleep_quality": null,
       "sleep_hours": null,
@@ -194,11 +194,11 @@
   "derived_metrics": {
     "recovery_index": null,
     "hrv_baseline_7d": 43.7,
-    "rhr_baseline_7d": 56,
+    "rhr_baseline_7d": 56.1,
     "hrv_baseline_28d": 46.0,
-    "rhr_baseline_28d": 54.4,
+    "rhr_baseline_28d": 54.5,
     "latest_hrv": null,
-    "latest_rhr": null,
+    "latest_rhr": 54,
     "acwr": 1.37,
     "acwr_interpretation": "caution",
     "monotony": 0.58,
@@ -368,10 +368,10 @@
     "p_max": 1108,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-29T01:05:55.062760",
+    "calculation_timestamp": "2026-12-29T08:15:49.717827",
     "data_quality": {
       "hrv_data_points": 6,
-      "rhr_data_points": 6,
+      "rhr_data_points": 7,
       "activities_7d": 5,
       "activities_28d": 27,
       "planned_workouts_7d": 0,
@@ -687,7 +687,7 @@
     {
       "date": "2026-12-28",
       "weight_kg": null,
-      "resting_hr": 57,
+      "resting_hr": 60,
       "hrv_rmssd": 47.0,
       "hrv_sdnn": null,
       "sleep_hours": 7.22,
@@ -703,7 +703,7 @@
     {
       "date": "2026-12-29",
       "weight_kg": null,
-      "resting_hr": null,
+      "resting_hr": 54,
       "hrv_rmssd": null,
       "hrv_sdnn": null,
       "sleep_hours": null,
@@ -732,7 +732,7 @@
     "total_tss": 422,
     "activities_count": 5,
     "avg_hrv": 43.7,
-    "avg_resting_hr": 56.0
+    "avg_resting_hr": 56.1
   },
   "race_calendar": {
     "next_race": null,
